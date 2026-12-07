@@ -134,6 +134,12 @@ class DonorRule(EligibilityRule):               # ticket pledge, not law
     # or states publicly that they are medically or legally disqualified.
     # EQUIVALENT_SERVICE: a public-service act of comparable personal risk
     # (the "skydive equivalent"). What qualifies is not yet defined.
+    # Clayman's reason: Presidents and Vice Presidents oversee a community
+    # where about 100,000 people wait for a kidney or liver and many die for
+    # lack of living donors. Declining to donate while holding that office
+    # is, in his word, "chicken". A President who donated would lead by
+    # example; the Vice President can be Acting President during surgery
+    # and recovery (25th Am. § 3). (Waiting-list figure from memory.)
     def permits(s):
         return s.person.donor_status in {DONATED, PLEDGED, EQUIVALENT_SERVICE,
                                          MEDICALLY_DISQUALIFIED, LEGALLY_DISQUALIFIED}

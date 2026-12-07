@@ -49,6 +49,21 @@ The author's view, in his words, is that **we should stop electing chickens into
 
 The design applies this through voluntary pledges: open medical and financial records, disclosure of a full civil rights record (the author's name for what is now called a criminal record), few or no bodyguards, a pledge to step down if 60 percent of the House votes to impeach, and a public charge channel where any citizen can bring a charge against a President and see it debated and scored.
 
+### The same argument applies to organ donation
+
+The author applies the "chicken" argument to living organ donation as well. This is his view:
+
+- **The need.** Presidents and Vice Presidents oversee a community in which about 100,000 people are waiting for a kidney or liver, and many die, almost entirely needlessly, because too few living donors step forward.
+- **The example not set.** A President who donated would show, by leadership example, how much living donation matters. The author's figure is that one donor could save up to 6 other Americans.
+- **The current President.** In the author's view, the current President has never served in danger for the public in his life, could make this commitment, and has not. On that view, each day in office without it is a choice to let more Americans die.
+- **It is practical.** The Vice President, JD Vance, could serve as Acting President during the surgery and a short recovery, under Section 3 of the 25th Amendment.
+
+Three cautions from the drafter:
+
+- **The numbers are unverified.** The waiting-list figure is from memory. A living donor gives one kidney or part of a liver; the "up to 6" figure may rest on donation chains, and its basis is not stated.
+- **Age.** A donor of the current President's age would very likely be medically ruled out. The design's donor rule already allows for that: a candidate may state publicly that they are medically disqualified.
+- **It is a pledge.** No law requires any officeholder to donate.
+
 The author goes further and proposes that a President should also answer to a single appointed office with authority to use physical force. That part is not modelled in this repository.
 
 ## What is in this repository

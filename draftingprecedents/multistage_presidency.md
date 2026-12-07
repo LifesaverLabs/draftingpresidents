@@ -199,6 +199,10 @@ There are three other ways out, at any stance:
 3. A person who has declined, or whose status is unknown, does not meet this rule.
 4. **[Reserved]** What qualifies as an Equivalent Service.
 
+> **Author's note.** Presidents and Vice Presidents oversee a community where about 100,000 people wait for a kidney or liver and many die for lack of living donors. Declining to donate while holding that office is, in the author's word, "chicken". A President who donated would lead by example. The Vice President can be Acting President during surgery and recovery (25th Amendment, § 3).
+
+> **Drafter's note.** The waiting-list figure is from memory and was not checked in this review.
+
 ### Article 10. Openness: reasons
 
 > **Author's note.** Loss of privacy is inherent in these roles. Three reasons:
