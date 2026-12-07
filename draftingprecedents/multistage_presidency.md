@@ -207,7 +207,7 @@ There are three other ways out, at any stance:
 > 2. Medical history is to be assessed in the open, so that adversaries cannot hold it as a blackmail weapon.
 > 3. Every party is free and clear of conflicts of interest, or declares those that remain, and only allowable ones may remain.
 
-Article 13 covers the civil rights and criminal part of life history. **[Reserved]** What else "life history" means.
+Article 13 covers the civil rights part of life history. **[Reserved]** What else "life history" means.
 
 ### Article 11. Medical openness
 
@@ -244,11 +244,13 @@ Article 13 covers the civil rights and criminal part of life history. **[Reserve
    - whether anything else is allowable;
    - what cures a conflict that is not allowable: divestiture, blind trust or recusal.
 
-### Article 13. Justice history
+### Article 13. Civil rights record
 
 **Ticket pledge.** See OPEN-11.
 
-1. Each candidate shall disclose to the public every civil rights or criminal experience in their life, whether or not it was ever charged.
+> **Author's note on naming** (proposed, "for better or worse"). What is now called a criminal record is renamed a **civil rights record**. The natural question on such a record is: "Were you defending or eroding civil rights?"
+
+1. Each candidate shall disclose to the public every civil rights experience in their life, including everything now called criminal, whether or not it was ever charged.
 2. Each candidate shall discuss how each one could have been prevented or resolved better.
 3. The period covered runs from the age of suffrage to the early debates.
 4. After that the duty is ongoing, whenever a serious issue arises that is or should be chargeable in our, or their, model of justice, care and education.
@@ -808,7 +810,7 @@ Design patterns suggested by Clayman, 2026-12-05. Not final. Open for deep debat
 | OPEN-8 | | Open only on the conscript path: a Vice President-elect drafted against his will who then declines the oath. Every stage requires the oath. |
 | OPEN-9 | Lessig takes the Vice President slot, unless he registers directly. | |
 | OPEN-10 | | What threshold justifies a draft, and in which forum. |
-| OPEN-11 | | For the community: the design of the justice history rule (Article 13), which puts candidates to a cruel trilemma. The author leans hard in favour. |
+| OPEN-11 | | For the community: the design of the civil rights record rule (Article 13), which puts candidates to a cruel trilemma. The author leans hard in favour. |
 | OPEN-12 | | The charge channel (Article 16). Its scales, thresholds, operator and last rung are undefined. The author proposes force rungs; they are not modelled here. |
 
 ## Appendix B. Authorities cited

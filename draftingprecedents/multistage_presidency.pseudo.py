@@ -147,8 +147,7 @@ class DonorRule(EligibilityRule):               # ticket pledge, not law
 #      cannot hold it as a blackmail weapon.
 #   3. Every party is free and clear of conflicts of interest, or declares
 #      those that remain, and only allowable ones may remain.
-# Life history: JusticeHistoryRule covers its civil rights and criminal
-# part. What else "life history" means is undefined.
+# Life history: CivilRightsRecordRule covers its civil rights part. What else "life history" means is undefined.
 
 class MedicalOpennessRule(EligibilityRule):     # ticket pledge, not law
     # Radical openness on medical records is a condition of service, at any
@@ -193,10 +192,14 @@ class FinancialOpennessRule(EligibilityRule):   # ticket pledge, beyond current 
                         for c in s.person.conflicts_remaining(at=s.start)))
 
 
-class JusticeHistoryRule(EligibilityRule):      # ticket pledge, not law. OPEN-11
-    # Each candidate discloses to the public every civil rights or criminal
-    # experience in their life, whether or not it was ever charged, and
-    # discusses how each could have been prevented or resolved better.
+class CivilRightsRecordRule(EligibilityRule):      # ticket pledge, not law. OPEN-11
+    # Naming (Clayman, proposed, "for better or worse"): what is now called a
+    # criminal record is renamed a CIVIL RIGHTS RECORD. The natural question
+    # on such a record: "Were you defending or eroding civil rights?"
+    # Each candidate discloses to the public every civil rights experience
+    # in their life (including everything now called criminal), whether or
+    # not it was ever charged, and discusses how each could have been
+    # prevented or resolved better.
     # Period: from the age of suffrage to the early debates, then ongoing,
     # whenever a serious issue arises that is or should be chargeable in our,
     # or their, model of justice, care and education.
@@ -233,7 +236,7 @@ class JusticeHistoryRule(EligibilityRule):      # ticket pledge, not law. OPEN-1
     #   - who judges a disclosure complete, and whether any disclosed
     #     conduct bars service or all of it goes to the voters.
     def permits(s):
-        h = s.person.justice_history
+        h = s.person.civil_rights_record
         return (h.disclosed_in_full(from=s.person.age_of_suffrage,
                                     before=first_debate)
                 and h.each_discussed("how prevented or resolved better")
@@ -776,7 +779,7 @@ class SuccessionStage(Stage):                    # Stage 3: Snap Election Presid
 class MultistagePresidency:
     rules = [ConstitutionalRule(), ConsentRule(), DonorRule(),
              MedicalOpennessRule(), FinancialOpennessRule(),
-             JusticeHistoryRule(), ServicePledgeRule(),
+             CivilRightsRecordRule(), ServicePledgeRule(),
              CommanderInChiefAgeRule()]
 
     def main(lessig, arms, vp_plan, continuer=None, writ_granted=False):
@@ -837,7 +840,7 @@ class MultistagePresidency:
 #           will who then declines the oath. Every stage requires the oath.
 #   OPEN-9  PROPOSED: VP slot, unless Lessig registers directly.
 #   OPEN-10 OPEN: what threshold justifies a draft, and in which forum.
-#   OPEN-11 OPEN, for the community: the design of JusticeHistoryRule, which
+#   OPEN-11 OPEN, for the community: the design of CivilRightsRecordRule, which
 #           puts candidates to a cruel trilemma. Clayman leans hard in favour.
 #   OPEN-12 OPEN: the charge channel. Its scales, thresholds, operator and
 #           last rung are undefined. Clayman proposes force rungs; they are
